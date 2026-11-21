@@ -2,5 +2,6 @@
   "factorial",
   "palindrome",
   "anagram_check",
-  "reverse_string"
+  "reverse_string",
+  "merge_sorted_arrays"
 ]
