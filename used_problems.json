@@ -3,5 +3,6 @@
   "palindrome",
   "anagram_check",
   "reverse_string",
-  "merge_sorted_arrays"
+  "merge_sorted_arrays",
+  "is_prime"
 ]
