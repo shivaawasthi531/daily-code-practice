@@ -4,5 +4,6 @@
   "anagram_check",
   "reverse_string",
   "merge_sorted_arrays",
-  "is_prime"
+  "is_prime",
+  "power_of_two"
 ]
