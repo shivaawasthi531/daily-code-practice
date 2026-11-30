@@ -6,5 +6,6 @@
   "merge_sorted_arrays",
   "is_prime",
   "power_of_two",
-  "bubble_sort"
+  "bubble_sort",
+  "binary_search"
 ]
