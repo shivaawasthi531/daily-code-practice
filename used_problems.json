@@ -7,5 +7,6 @@
   "is_prime",
   "power_of_two",
   "bubble_sort",
-  "binary_search"
+  "binary_search",
+  "gcd"
 ]
