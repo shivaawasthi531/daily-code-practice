@@ -8,5 +8,6 @@
   "power_of_two",
   "bubble_sort",
   "binary_search",
-  "gcd"
+  "gcd",
+  "two_sum"
 ]
