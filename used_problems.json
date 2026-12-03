@@ -9,5 +9,6 @@
   "bubble_sort",
   "binary_search",
   "gcd",
-  "two_sum"
+  "two_sum",
+  "count_vowels"
 ]
