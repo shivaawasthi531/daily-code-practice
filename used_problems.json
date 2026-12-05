@@ -10,5 +10,6 @@
   "binary_search",
   "gcd",
   "two_sum",
-  "count_vowels"
+  "count_vowels",
+  "fibonacci"
 ]
