@@ -11,5 +11,6 @@
   "gcd",
   "two_sum",
   "count_vowels",
-  "fibonacci"
+  "fibonacci",
+  "max_subarray"
 ]
