@@ -12,5 +12,6 @@
   "two_sum",
   "count_vowels",
   "fibonacci",
-  "max_subarray"
+  "max_subarray",
+  "linked_list_reverse"
 ]
