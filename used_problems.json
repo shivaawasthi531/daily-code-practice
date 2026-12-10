@@ -1,17 +1,3 @@
 [
-  "factorial",
-  "palindrome",
-  "anagram_check",
-  "reverse_string",
-  "merge_sorted_arrays",
-  "is_prime",
-  "power_of_two",
-  "bubble_sort",
-  "binary_search",
-  "gcd",
-  "two_sum",
-  "count_vowels",
-  "fibonacci",
-  "max_subarray",
-  "linked_list_reverse"
+  "anagram_check"
 ]
