@@ -1,5 +1,6 @@
 [
   "anagram_check",
   "factorial",
-  "merge_sorted_arrays"
+  "merge_sorted_arrays",
+  "count_vowels"
 ]
