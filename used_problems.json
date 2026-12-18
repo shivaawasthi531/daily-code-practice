@@ -4,5 +4,6 @@
   "merge_sorted_arrays",
   "count_vowels",
   "two_sum",
-  "bubble_sort"
+  "bubble_sort",
+  "fibonacci"
 ]
