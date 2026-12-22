@@ -6,5 +6,6 @@
   "two_sum",
   "bubble_sort",
   "fibonacci",
-  "palindrome"
+  "palindrome",
+  "power_of_two"
 ]
