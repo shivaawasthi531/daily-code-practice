@@ -7,5 +7,6 @@
   "bubble_sort",
   "fibonacci",
   "palindrome",
-  "power_of_two"
+  "power_of_two",
+  "linked_list_reverse"
 ]
