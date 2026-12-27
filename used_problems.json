@@ -9,5 +9,6 @@
   "palindrome",
   "power_of_two",
   "linked_list_reverse",
-  "reverse_string"
+  "reverse_string",
+  "binary_search"
 ]
