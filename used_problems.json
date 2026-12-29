@@ -10,5 +10,6 @@
   "power_of_two",
   "linked_list_reverse",
   "reverse_string",
-  "binary_search"
+  "binary_search",
+  "gcd"
 ]
