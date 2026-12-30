@@ -11,5 +11,6 @@
   "linked_list_reverse",
   "reverse_string",
   "binary_search",
-  "gcd"
+  "gcd",
+  "max_subarray"
 ]
