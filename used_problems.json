@@ -12,5 +12,6 @@
   "reverse_string",
   "binary_search",
   "gcd",
-  "max_subarray"
+  "max_subarray",
+  "is_prime"
 ]
